@@ -1,0 +1,4 @@
+nims,101012500074 101012500108 101012500129 101012500137 101012500297
+sistem,model,jam_sibuk,jumlah_datang,jumlah_ditolak,jumlah_menunggu,lambda_per_menit,h_menit,A_erlang,kinerja_saat_ini,saluran_dibutuhkan,saluran_proyeksi,unit_tertagih,pendapatan_rp,pendapatan_hilang_rp
+Sistem 1,C,10,326,0,176,0.776,3.718,2.886,0.581,5,6,1379,1820280,0
+Sistem 2,B,9,364,26,0,0.867,2.542,2.203,0.049,7,8,1039,987050,52113.170
